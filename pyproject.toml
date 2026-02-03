@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-compactor"
+version = "1.0.0"
+description = "AI-powered log compression using Claude to preserve key information while reducing size"
+readme = "README.md"
+authors = [
+    {name = "Claude Assistant", email = "assistant.mik.tf@gmail.com"}
+]
+license = {text = "MIT"}
+requires-python = ">=3.8"
+dependencies = [
+    "anthropic>=0.39.0"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Logging",
+    "Topic :: Text Processing",
+]
+keywords = ["log", "compression", "ai", "claude", "summarization", "token-reduction"]
+
+[project.urls]
+Homepage = "https://github.com/mik-tf/log-compactor"
+Repository = "https://github.com/mik-tf/log-compactor"
+Issues = "https://github.com/mik-tf/log-compactor/issues"
+
+[project.scripts]
+log-compact = "compact:main"
+
+[tool.setuptools]
+py-modules = ["compact"]
